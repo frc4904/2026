@@ -93,32 +93,4 @@ public class DefaultOperator extends Operator {
         /// NOTIFS
         // joystick.button7.onTrue(Notifications.c_sendRandom());
 
-        /// ORCHESTRA
-        // CustomTalonFX[] motors = {
-        //     Component.flDrive,
-        //     Component.frDrive,
-        //     Component.blDrive,
-        //     Component.brDrive,
-        //     Component.flTurn,
-        //     null, null, null,
-        //     Component.frTurn,
-        //     null, null, null,
-        //     Component.blTurn,
-        //     null, null, null,
-        //     Component.brTurn
-        // };
-
-        // joystick.button7.onTrue(OrchestraSubsystem.c_loadAndPlaySong(
-        //     "shreksophone",
-        //     4,
-        //     motors
-        // ));
-        // joystick.button8.onTrue(OrchestraSubsystem.c_loadAndPlaySong(
-        //     "coconutNyoom",
-        //     4,
-        //     motors
-        // ));
-
-        // joystick.button12.onTrue(new InstantCommand(OrchestraSubsystem::stopAll));
-    }
-}
+    }}
