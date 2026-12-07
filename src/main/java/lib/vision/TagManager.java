@@ -80,7 +80,7 @@ public final class TagManager {
                     cameraOffset.plus(cameraToTag),
                     tagPose.get(),
                     time,
-                    0
+                    camera
                 ));
             }
         } catch (JsonProcessingException e) {
